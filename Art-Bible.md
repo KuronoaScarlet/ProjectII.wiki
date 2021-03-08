@@ -15,12 +15,13 @@
 ## Color Palette
 
 ## Camera Position
+The camera's vision give the player an tridimensional view point from top to bottom. The player can't move the camera, so it's static.
+
+<img src="https://cdn.discordapp.com/attachments/811252945915740200/818450190763032606/unknown.png" width="501" height="441" />
 
 ## Characters
 
 ## Atmosphere and Environment
-
-<img src="https://cdn.discordapp.com/attachments/811252945915740200/818450190763032606/unknown.png" width="501" height="441" />
 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450471395131412/unknown.png" width="501" height="441" />
 
