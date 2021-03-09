@@ -1,4 +1,4 @@
-## Index:
+# Index:
 * Art Syle
 * Color Palette
 * Camera Position
@@ -7,27 +7,27 @@
 * Animations
 * Guidelines
 
-## Art Style
+# Art Style
 
-## Level of Detail
+# Level of Detail
 
-## Color Palette
+# Color Palette
 
-## Camera Position
+# Camera Position
 The camera's vision give the player an tridimensional view point from top to bottom. The player can't move the camera, so it's static.
 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450190763032606/unknown.png" width="501" height="441" />
 
-## Characters
+# Characters
 
-## Atmosphere and Environment
+# Atmosphere and Environment
 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450471395131412/unknown.png" width="501" height="441" />
 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450586088374302/unknown.png" width="501" height="441" />
 
 
-## Animations
+# Animations
 
-## Guidelines
+# Guidelines
 
