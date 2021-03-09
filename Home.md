@@ -15,8 +15,11 @@ Welcome to the [Game Title] wiki!
 
 ## Index
 Browse through our wiki to know more about our Project!
-- **[Home]()**
+- **[Home](https://github.com/KuronoaScarlet/ProjectII/wiki)**
 - **[Game Design Document]()**
 - **[Tech Design Document]()**
 - **[Production Plan]()**
 - **[GUI Design Document]()**
+- **[Art Bible](https://github.com/KuronoaScarlet/ProjectII/wiki/Art-Bible)**
+- **[Audio Bible]()**
+- **[QA Workflow]()**
