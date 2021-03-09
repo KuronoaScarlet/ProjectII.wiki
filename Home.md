@@ -14,7 +14,9 @@ Welcome to the [Game Title] wiki!
 | **[Oriol Valverde Agramunt](https://github.com/Makinilla-maker)**   | *Artist & QA Engineer* |
 
 ## Index
+Browse through our wiki to know more about our Project!
 - **[Home]()**
 - **[Game Design Document]()**
 - **[Tech Design Document]()**
 - **[Production Plan]()**
+- **[GUI Design Document]()**
