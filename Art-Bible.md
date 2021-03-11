@@ -38,6 +38,7 @@ As protagonists, it is still not clear what genre the character will have or if 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/819623912635367464/Witch_idle_32x32.png" width="246" height="128" />
 
 # Atmosphere and Environment
+We want to make the game as realistic as possible so all the enviroments can be very similiar to the ones found in the real life. By doing so the player can find all the places in the game familiar and hopefully we will wake a desire to explore the whole map.
 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450471395131412/unknown.png" width="501" height="441" />
 
