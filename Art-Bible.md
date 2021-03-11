@@ -16,7 +16,7 @@
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/819373520814342214/palette_interiors_x3.png" width="252" height="540" />
 
 # Camera Position
-The camera's vision give the player an tridimensional view point from top to bottom. The player can't move the camera, so it's static.
+The camera's vision give the player a tridimensional view point from top to bottom. The player can't move the camera, so it's static. We will have a fog of war so the player can only see the room he/she is in.
 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450190763032606/unknown.png" width="501" height="441" />
 
