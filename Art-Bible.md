@@ -21,6 +21,15 @@ The camera's vision give the player an tridimensional view point from top to bot
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450190763032606/unknown.png" width="501" height="441" />
 
 # Characters
+As protagonists, it is still not clear what genre the character will have or if it will be customizable. But we have some ideas and examples.
+
+<img src="https://cdn.discordapp.com/attachments/811252945915740200/819622880513228880/Bruce_idle_32x32.png" width="246" height="128" />
+
+<img src="https://cdn.discordapp.com/attachments/811252945915740200/819623884756221952/Ash_idle_32x32.png" width="246" height="128" />
+
+<img src="https://cdn.discordapp.com/attachments/811252945915740200/819623894771302410/Conference_woman_idle_32x32.png" width="246" height="128" />
+
+<img src="https://cdn.discordapp.com/attachments/811252945915740200/819623912635367464/Witch_idle_32x32.png" width="246" height="128" />
 
 # Atmosphere and Environment
 
