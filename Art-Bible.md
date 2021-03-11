@@ -20,6 +20,9 @@ The camera's vision give the player a tridimensional view point from top to bott
 
 <img src="https://cdn.discordapp.com/attachments/811252945915740200/818450190763032606/unknown.png" width="501" height="441" />
 
+# Scale
+The whole game is scaled in a 32 by 32 scale, but some objects are made by us so they are sized in such a way that works with the map whole structure.
+
 # Characters
 As protagonists, it is still not clear what genre the character will have or if it will be customizable. But we have some ideas and examples.
 
