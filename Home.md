@@ -1,6 +1,12 @@
 # [Game Title]
 Welcome to the [Game Title] wiki!
-[Game description]
+
+## Game Description and Screenshots
+*"It seems that here they take very seriously about the clubs ... We will have to fight and be the best of the institute then!"*
+
+In this game you will take on the shoes of a new exchange student who has recently entered the Despair Institute, famous for its spring festivals and the large number of clubs that reside there.
+Through the collection of materials, the creation of gadgets and weapons, and dialogue or fights with other students; you will be in charge of taking your club to the top using any means possible, and in this way providing all festival visitors with the greatest spectacle ever seen in Despair. 
+
 [Screenshot]
 
 ## Developers
