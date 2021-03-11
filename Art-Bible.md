@@ -22,7 +22,8 @@ The camera's vision give the player a tridimensional view point from top to bott
 
 # Scale
 The whole game is scaled in a 32 by 32 scale, but some objects are made by us so they are sized in such a way that works with the map whole structure.
-
+The game proportions are realistic, in the game scale, we have decided to do it so to emphasize the immersion of the player in the game world.
+We have also decided to create big rooms so the players can explore as much space as they want, and by doing it so the game will be funnier to play
 # Characters
 As protagonists, it is still not clear what genre the character will have or if it will be customizable. But we have some ideas and examples.
 
