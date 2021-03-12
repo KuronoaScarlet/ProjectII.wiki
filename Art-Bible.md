@@ -11,9 +11,17 @@
 
 
 The art style of our game is a pixelart type and all assets of our game are created by [Limezu](https://limezu.itch.io/moderninteriors). At the time, we were looking for a pixel art asset that is the most realistic and that represents reality more but without losing the charm of pixel art.
+Here I am going to put one of the photos that I had on the website that made us fall in love with this asset.
 
+
+<img src="https://cdn.discordapp.com/attachments/337226725928861696/819891729267425280/unknown.png" width="697" height="586" />
 
 # Level of Detail
+
+Based on what we have explained, the level of detail will be limited, it will not be a hyper realistic game or a lowpoly game. Rather, we will be based on a detailed pixelart game. Here are some examples of visual components of our game.
+
+
+<img src="https://cdn.discordapp.com/attachments/811252945915740200/819894862098464809/7_Art_32x32.png" width="512" height="224" />
 
 # Color Palette
 
