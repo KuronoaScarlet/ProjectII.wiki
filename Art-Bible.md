@@ -9,6 +9,10 @@
 
 # Art Style
 
+
+The art style of our game is a pixelart type and all assets of our game are created by [Limezu](https://limezu.itch.io/moderninteriors). At the time, we were looking for a pixel art asset that is the most realistic and that represents reality more but without losing the charm of pixel art.
+
+
 # Level of Detail
 
 # Color Palette
