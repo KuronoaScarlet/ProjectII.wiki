@@ -21,7 +21,6 @@ Through the collection of materials, the creation of gadgets and weapons, and di
 
 ## Index
 Browse through our wiki to know more about our Project!
-- **[Home](https://github.com/KuronoaScarlet/ProjectII/wiki)**
 - **[Game Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/Game-Design-Document)**
 - **[Tech Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/Tech-Design-Document)**
 - **[Production Plan](https://github.com/KuronoaScarlet/ProjectII/wiki/Production-Plan)**
