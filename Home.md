@@ -1,5 +1,5 @@
-# [Game Title]
-Welcome to the [Game Title] wiki!
+# Caronte Mandate
+Welcome to the **Caronte Mandate** wiki!
 
 ## Game Description and Screenshots
 *"It seems that here they take very seriously about the clubs ... We will have to fight and be the best of the institute then!"*
