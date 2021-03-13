@@ -39,15 +39,16 @@ The game proportions are realistic, in the game scale, we have decided to do it 
 
 We have also decided to create big rooms so the players can explore as much space as they want, and by doing it so the game will be funnier to play
 # Characters
-As protagonists, it is still not clear what genre the character will have or if it will be customizable. But we have some ideas and examples.
+## Important Characters
 
-<img src="https://cdn.discordapp.com/attachments/811252945915740200/819622880513228880/Bruce_idle_32x32.png" width="246" height="128" />
+- Main Character: Persona no-binaria que se acaba de mudar, sin nada en particular
+- Isaac Palomer: Second character of the main group. He likes rock and play Malphite top.
+- Paula Motta: Third character of the main group. She is funny, innocent, somewhat nerdy and with a rather ostentatious character but that sometimes borders on ridiculousness. She has long, lilac hair. He wears a croptrop shirt from I love aliens and a tracksuit as pants
+- Marc Ruizo
+- Oriol Valgreen
+- Isaac Newlgón
+- Ignasi Atigrado
 
-<img src="https://cdn.discordapp.com/attachments/811252945915740200/819623884756221952/Ash_idle_32x32.png" width="246" height="128" />
-
-<img src="https://cdn.discordapp.com/attachments/811252945915740200/819623894771302410/Conference_woman_idle_32x32.png" width="246" height="128" />
-
-<img src="https://cdn.discordapp.com/attachments/811252945915740200/819623912635367464/Witch_idle_32x32.png" width="246" height="128" />
 
 # Atmosphere and Environment
 We want to make the game as realistic as possible so all the enviroments can be very similiar to the ones found in the real life. By doing so the player can find all the places in the game familiar and hopefully we will wake a desire to explore the whole map.
