@@ -22,10 +22,10 @@ Through the collection of materials, the creation of gadgets and weapons, and di
 
 ## Index
 Browse through our wiki to know more about our Project!
-- **[Game Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/Game-Design-Document)**
-- **[Tech Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/Tech-Design-Document)**
-- **[Production Plan](https://github.com/KuronoaScarlet/ProjectII/wiki/Production-Plan)**
-- **[GUI Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/GUI-Design-Document)**
-- **[Art Bible](https://github.com/KuronoaScarlet/ProjectII/wiki/Art-Bible)**
-- **[Audio Bible](https://github.com/KuronoaScarlet/ProjectII/wiki/Audio-Bible)**
-- **[QA Workflow](https://github.com/KuronoaScarlet/ProjectII/wiki/QA-Workflow)**
+- **[Game Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/1.-Game-Design-Document)**
+- **[Tech Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/3.-Tech-Design-Document)**
+- **[Production Plan](https://github.com/KuronoaScarlet/ProjectII/wiki/6.-Production-Plan)**
+- **[GUI Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/2.-GUI-Design-Document)**
+- **[Art Bible](https://github.com/KuronoaScarlet/ProjectII/wiki/4.-Art-Bible)**
+- **[Audio Bible](https://github.com/KuronoaScarlet/ProjectII/wiki/5.-Audio-Bible)**
+- **[QA Workflow](https://github.com/KuronoaScarlet/ProjectII/wiki/7.-QA-Workflow)**
