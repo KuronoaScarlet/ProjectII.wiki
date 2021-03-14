@@ -23,9 +23,9 @@ Through the collection of materials, the creation of gadgets and weapons, and di
 ## Index
 Browse through our wiki to know more about our Project!
 - **[Game Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/1.-Game-Design-Document)**
-- **[Tech Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/3.-Tech-Design-Document)**
-- **[Production Plan](https://github.com/KuronoaScarlet/ProjectII/wiki/6.-Production-Plan)**
 - **[GUI Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/2.-GUI-Design-Document)**
+- **[Tech Design Document](https://github.com/KuronoaScarlet/ProjectII/wiki/3.-Tech-Design-Document)**
 - **[Art Bible](https://github.com/KuronoaScarlet/ProjectII/wiki/4.-Art-Bible)**
 - **[Audio Bible](https://github.com/KuronoaScarlet/ProjectII/wiki/5.-Audio-Bible)**
+- **[Production Plan](https://github.com/KuronoaScarlet/ProjectII/wiki/6.-Production-Plan)**
 - **[QA Workflow](https://github.com/KuronoaScarlet/ProjectII/wiki/7.-QA-Workflow)**
