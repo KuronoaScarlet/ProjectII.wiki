@@ -16,7 +16,7 @@ Through the collection of materials, the creation of gadgets and weapons, and di
 | **[Isaac Digón Donaire](https://github.com/isaac553876299)**   | *Main programmer & Audio engineer* |
 | **[Marc Ruiz Pastor](https://github.com/Ruizo)**   | *Designer & Managenent* |
 | **[Pau Motta i Rodríguez](https://github.com/paumotta)**   | *Game Designer & Artist* |
-| **[Isaac Colomer Casas](https://github.com/isaaColomer)**   | *UI Designer & Programmer* |
+| **[Isaac Colomer Casas](https://github.com/isaaColomer)**   | *UI Designer & Audio Producer* |
 | **[Oriol Valverde Agramunt](https://github.com/Makinilla-maker)**   | *Artist & QA Engineer* |
 
 ## Index
